@@ -1,0 +1,21 @@
+IMGEffector Studio - Freeware License
+Copyright (c) 2026 Brokenship. All rights reserved.
+
+1. You may use this software free of charge, for personal or commercial work.
+   The images you create with it are yours.
+2. You may not sell, rent, sublicense or charge for the software or any part of it.
+3. You may not publish or distribute the software, its source code or modified
+   versions, under its own or any other name, without written permission from Brokenship.
+4. You may not remove or change the author name, copyright notice or this license.
+5. You may not use its code, design or icon in another product.
+6. The software is provided "as is", without warranty of any kind. The author is
+   not liable for any damage or data loss.
+7. If you break these terms, your right to use the software ends.
+
+Third-party components keep their own licenses (see THIRD_PARTY.txt); these terms
+do not limit the rights those licenses give you.
+
+--- Magyar összefoglaló (vita esetén az angol szöveg az irányadó) ---
+Ingyenesen használható, a készített képek a tieid. Tilos árulni, más nevén vagy
+bármilyen formában tovabbadni, a készítő nevet es a licencet eltávolítani,
+illetve a kódot vagy az ikont más termekben felhasznalni.
